@@ -9,7 +9,7 @@ export const Route = createFileRoute("/")({
       { title: "بدون سكر — ابدأ رحلتك اليوم" },
       { name: "description", content: "تطبيق يساعدك على الإقلاع عن السكر والخبز الأبيض من خلال تتبع العادات والإنجازات." },
       { property: "og:title", content: "بدون سكر — ابدأ رحلتك اليوم" },
-      { property: "og:description", content: "تتبع رحلتك للإقلاع عن السكر والخبز الأبيض." },
+      { property: "og:description", content: "تطبيق يساعدك على الإقلاع عن السكر والخبز الأبيض من خلال تتبع العادات والإنجازات." },
     ],
   }),
   component: Welcome,
