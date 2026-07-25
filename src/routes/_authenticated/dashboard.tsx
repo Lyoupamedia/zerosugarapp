@@ -66,9 +66,8 @@ function Dashboard() {
     const row = {
       user_id: u.user.id,
       date: today,
-      sugar_clean: existing?.sugar_clean ?? null,
-      bread_clean: existing?.bread_clean ?? null,
-      [field]: clean,
+      sugar_clean: field === "sugar_clean" ? clean : existing?.sugar_clean ?? null,
+      bread_clean: field === "bread_clean" ? clean : existing?.bread_clean ?? null,
     };
     const { error } = await supabase.from("daily_checkins").upsert(row, { onConflict: "user_id,date" });
     if (error) {
